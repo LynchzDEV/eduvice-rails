@@ -51,6 +51,8 @@ Add modern card-based styling to `app/assets/stylesheets/application.css` with:
 - Modern typography and spacing
 - Mobile-friendly responsive design
 
+**Reference:** See the complete CSS and HTML modifications at: https://github.com/LynchzDEV/eduvice-rails/commit/1bcd49
+
 ## Features
 
 - ✅ Create new todos
