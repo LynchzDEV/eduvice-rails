@@ -1,17 +1,15 @@
-<div id="<%= dom_id todo %>">
-  <p>
-    <strong>Title:</strong>
-    <%= todo.title %>
-  </p>
+<div id="<%= dom_id todo %>" class="todo-card <%= 'completed' if todo.completed %>">
+  <h3 class="todo-title"><%= todo.title %></h3>
 
-  <p>
-    <strong>Description:</strong>
-    <%= todo.description %>
-  </p>
+  <% if todo.description.present? %>
+    <p class="todo-description"><%= todo.description %></p>
+  <% end %>
 
-  <p>
-    <strong>Completed:</strong>
-    <%= todo.completed %>
-  </p>
+  <span class="todo-status <%= todo.completed? ? 'completed' : 'pending' %>">
+    <%= todo.completed? ? '✓ Completed' : '⏳ Pending' %>
+  </span>
 
+  <div class="todo-actions">
+    <%= link_to "View Details", todo, class: "todo-link" %>
+  </div>
 </div>
